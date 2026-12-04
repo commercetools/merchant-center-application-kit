@@ -1,5 +1,7 @@
 # @commercetools-frontend/babel-preset-mc-app
 
+## 27.18.1
+
 ## 27.18.0
 
 ## 27.17.1
