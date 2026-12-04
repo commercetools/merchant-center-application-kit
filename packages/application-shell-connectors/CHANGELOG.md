@@ -1,5 +1,15 @@
 # @commercetools-frontend/application-shell-connectors
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3), [`8c8012d`](https://github.com/commercetools/merchant-center-application-kit/commit/8c8012d22b3996ba124ee497fe846c2c27f32fff)]:
+  - @commercetools-frontend/sentry@27.18.0
+  - @commercetools-frontend/application-config@27.18.0
+  - @commercetools-frontend/browser-history@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

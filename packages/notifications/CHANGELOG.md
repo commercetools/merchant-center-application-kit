@@ -1,5 +1,7 @@
 # @commercetools-frontend/notifications
 
+## 27.18.0
+
 ## 27.17.1
 
 ## 27.17.0

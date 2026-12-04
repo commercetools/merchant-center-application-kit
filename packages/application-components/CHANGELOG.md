@@ -1,5 +1,21 @@
 # @commercetools-frontend/application-components
 
+## 27.18.0
+
+### Patch Changes
+
+- [#4234](https://github.com/commercetools/merchant-center-application-kit/pull/4234) [`713d406`](https://github.com/commercetools/merchant-center-application-kit/commit/713d40690524e8446d6568ac45070c1a79dd9b39) Thanks [@Rombelirk](https://github.com/Rombelirk)! - Update `@commercetools-uikit/icons` to `20.6.8`, which bumps the transitive `dompurify` dependency to `3.4.17` (GHSA-cg2g-xh64-v4q7, GHSA-mrv2-3pqr-j5jr).
+
+- Updated dependencies [[`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3), [`8c8012d`](https://github.com/commercetools/merchant-center-application-kit/commit/8c8012d22b3996ba124ee497fe846c2c27f32fff)]:
+  - @commercetools-frontend/sentry@27.18.0
+  - @commercetools-frontend/application-config@27.18.0
+  - @commercetools-frontend/actions-global@27.18.0
+  - @commercetools-frontend/application-shell-connectors@27.18.0
+  - @commercetools-frontend/assets@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+  - @commercetools-frontend/i18n@27.18.0
+  - @commercetools-frontend/l10n@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

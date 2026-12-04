@@ -1,5 +1,18 @@
 # @commercetools-frontend/mc-scripts
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`713d406`](https://github.com/commercetools/merchant-center-application-kit/commit/713d40690524e8446d6568ac45070c1a79dd9b39), [`8c8012d`](https://github.com/commercetools/merchant-center-application-kit/commit/8c8012d22b3996ba124ee497fe846c2c27f32fff)]:
+  - @commercetools-frontend/application-components@27.18.0
+  - @commercetools-frontend/application-config@27.18.0
+  - @commercetools-frontend/assets@27.18.0
+  - @commercetools-frontend/babel-preset-mc-app@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+  - @commercetools-frontend/mc-dev-authentication@27.18.0
+  - @commercetools-frontend/mc-html-template@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes
