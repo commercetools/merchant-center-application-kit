@@ -1,5 +1,6 @@
 import type {
   Breadcrumb,
+  Client,
   Extra,
   Extras,
   Event,
@@ -103,6 +104,57 @@ const omitGraphqlDocument = <T extends Record<string, unknown> | undefined>(
   return rest as T;
 };
 
+const GRAPHQL_OPERATION_NAME = 'graphql.operation.name';
+const GRAPHQL_OPERATION_TYPE = 'graphql.operation.type';
+const GRAPHQL_TARGET = 'graphql.target';
+const MC_APPLICATION_NAME = 'mc.application.name';
+const GRAPHQL_PATH_REGEX = /\/graphql$/;
+
+// Adds bounded identifiers to GraphQL `http.client` spans so they can be
+// grouped by operation, target and application. Only the operation name, its
+// type and the target header are read; the query text and variables are not.
+export const graphqlSpanAttributesIntegration = () => ({
+  name: 'GraphQLSpanAttributes',
+  setup(client: Client) {
+    client.on('beforeOutgoingRequestSpan', (span, hint) => {
+      const { input } = hint as { input?: unknown[] };
+      const url = typeof input?.[0] === 'string' ? input[0] : undefined;
+      if (
+        !url ||
+        !GRAPHQL_PATH_REGEX.test(new URL(url, window.location.href).pathname)
+      ) {
+        return;
+      }
+      const init = (input?.[1] ?? {}) as RequestInit;
+      if (typeof init.body !== 'string') return;
+      let body: { operationName?: unknown; query?: unknown };
+      try {
+        body = JSON.parse(init.body);
+      } catch {
+        return;
+      }
+      const operationName =
+        typeof body.operationName === 'string' ? body.operationName : undefined;
+      const operationType =
+        typeof body.query === 'string'
+          ? body.query
+              .trimStart()
+              .match(/^(query|mutation|subscription)\b/)?.[1]
+          : undefined;
+      const headers = new Headers(init.headers);
+      const target = headers.get('X-Graphql-Target') ?? undefined;
+      const applicationName = window.app?.applicationName;
+
+      span.setAttributes({
+        ...(operationName && { [GRAPHQL_OPERATION_NAME]: operationName }),
+        ...(operationType && { [GRAPHQL_OPERATION_TYPE]: operationType }),
+        ...(target && { [GRAPHQL_TARGET]: target }),
+        ...(applicationName && { [MC_APPLICATION_NAME]: applicationName }),
+      });
+    });
+  },
+});
+
 const removeGraphqlDocumentFromBreadcrumb = (breadcrumb: Breadcrumb) =>
   breadcrumb.data
     ? { ...breadcrumb, data: omitGraphqlDocument(breadcrumb.data) }
@@ -151,6 +203,7 @@ export const boot = () => {
         // Names GraphQL `http.client` spans after the operation instead of
         // `POST https://mc-api.../graphql`.
         graphqlClientIntegration({ endpoints: [/\/graphql$/] }),
+        graphqlSpanAttributesIntegration(),
       ],
       // Sending 5% of transactions. We can adjust that as we see a need to.
       // Generally we need to find a balance between performance and data volume.
