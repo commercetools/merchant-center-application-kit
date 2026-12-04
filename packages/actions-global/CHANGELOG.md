@@ -1,5 +1,15 @@
 # @commercetools-frontend/actions-global
 
+## 27.18.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/browser-history@27.18.1
+  - @commercetools-frontend/constants@27.18.1
+  - @commercetools-frontend/notifications@27.18.1
+  - @commercetools-frontend/sentry@27.18.1
+
 ## 27.18.0
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @commercetools-frontend/l10n
 
+## 27.18.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/sentry@27.18.1
+
 ## 27.18.0
 
 ### Patch Changes

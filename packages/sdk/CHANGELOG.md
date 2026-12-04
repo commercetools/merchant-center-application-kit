@@ -1,5 +1,12 @@
 # @commercetools-frontend/sdk
 
+## 27.18.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/constants@27.18.1
+
 ## 27.18.0
 
 ### Patch Changes
