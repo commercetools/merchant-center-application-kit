@@ -1,5 +1,15 @@
 # @commercetools-frontend/sentry
 
+## 27.18.0
+
+### Patch Changes
+
+- [#4236](https://github.com/commercetools/merchant-center-application-kit/pull/4236) [`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3) Thanks [@ByronDWall](https://github.com/ByronDWall)! - Add `graphql.operation.name`, `graphql.operation.type`, `graphql.target` and `mc.application.name` attributes to GraphQL `http.client` spans, so they can be grouped by operation, target and application.
+
+- Updated dependencies []:
+  - @commercetools-frontend/browser-history@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

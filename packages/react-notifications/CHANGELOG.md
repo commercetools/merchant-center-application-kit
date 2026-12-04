@@ -1,5 +1,16 @@
 # @commercetools-frontend/react-notifications
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`713d406`](https://github.com/commercetools/merchant-center-application-kit/commit/713d40690524e8446d6568ac45070c1a79dd9b39), [`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3)]:
+  - @commercetools-frontend/application-components@27.18.0
+  - @commercetools-frontend/sentry@27.18.0
+  - @commercetools-frontend/actions-global@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+  - @commercetools-frontend/notifications@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

@@ -1,5 +1,25 @@
 # merchant-center-application-template-starter
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`713d406`](https://github.com/commercetools/merchant-center-application-kit/commit/713d40690524e8446d6568ac45070c1a79dd9b39)]:
+  - @commercetools-frontend/application-components@27.18.0
+  - @commercetools-frontend/actions-global@27.18.0
+  - @commercetools-frontend/application-shell@27.18.0
+  - @commercetools-frontend/application-shell-connectors@27.18.0
+  - @commercetools-frontend/assets@27.18.0
+  - @commercetools-frontend/babel-preset-mc-app@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+  - @commercetools-frontend/eslint-config-mc-app@27.18.0
+  - @commercetools-frontend/i18n@27.18.0
+  - @commercetools-frontend/jest-preset-mc-app@27.18.0
+  - @commercetools-frontend/l10n@27.18.0
+  - @commercetools-frontend/mc-dev-authentication@27.18.0
+  - @commercetools-frontend/mc-scripts@27.18.0
+  - @commercetools-frontend/permissions@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

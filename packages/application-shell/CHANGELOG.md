@@ -1,5 +1,26 @@
 # @commercetools-frontend/application-shell
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`713d406`](https://github.com/commercetools/merchant-center-application-kit/commit/713d40690524e8446d6568ac45070c1a79dd9b39), [`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3), [`8c8012d`](https://github.com/commercetools/merchant-center-application-kit/commit/8c8012d22b3996ba124ee497fe846c2c27f32fff)]:
+  - @commercetools-frontend/application-components@27.18.0
+  - @commercetools-frontend/sentry@27.18.0
+  - @commercetools-frontend/application-config@27.18.0
+  - @commercetools-frontend/actions-global@27.18.0
+  - @commercetools-frontend/application-shell-connectors@27.18.0
+  - @commercetools-frontend/assets@27.18.0
+  - @commercetools-frontend/browser-history@27.18.0
+  - @commercetools-frontend/constants@27.18.0
+  - @commercetools-frontend/i18n@27.18.0
+  - @commercetools-frontend/l10n@27.18.0
+  - @commercetools-frontend/notifications@27.18.0
+  - @commercetools-frontend/permissions@27.18.0
+  - @commercetools-frontend/react-notifications@27.18.0
+  - @commercetools-frontend/sdk@27.18.0
+  - @commercetools-frontend/url-utils@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

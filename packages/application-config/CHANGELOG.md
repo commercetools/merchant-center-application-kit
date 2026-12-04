@@ -1,5 +1,22 @@
 # @commercetools-frontend/application-config
 
+## 27.18.0
+
+### Minor Changes
+
+- [#4233](https://github.com/commercetools/merchant-center-application-kit/pull/4233) [`8c8012d`](https://github.com/commercetools/merchant-center-application-kit/commit/8c8012d22b3996ba124ee497fe846c2c27f32fff) Thanks [@kark](https://github.com/kark)! - Add an `exports` map so the package resolves under native Node ESM.
+
+  The package had no `exports` field, so `@commercetools-frontend/application-config/ssr` was a plain directory. Node's ESM loader refuses directory imports (`ERR_UNSUPPORTED_DIR_IMPORT`), which broke any consumer that runs or bundles the package without a bundler that resolves directories, such as `tsx` or `node dist/index.mjs`. Vite and other bundlers already handled it, so the problem only appeared in backend services.
+
+  The map exposes the root entry and the `./ssr` entry with `types`, `node`, `import` and `require` conditions, pointing at the existing `dist` builds. A `./package.json` entry and a `./*` wildcard keep existing deep imports working.
+
+  No code changes: the same files are served, only the resolution rules differ.
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/constants@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @commercetools-frontend/i18n
 
+## 27.18.0
+
+### Patch Changes
+
+- Updated dependencies [[`e09a2b9`](https://github.com/commercetools/merchant-center-application-kit/commit/e09a2b9b3623b6445005d4c6447e8d4fa77aeed3)]:
+  - @commercetools-frontend/sentry@27.18.0
+
 ## 27.17.1
 
 ### Patch Changes
