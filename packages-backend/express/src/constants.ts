@@ -1,6 +1,7 @@
 export const CLOUD_IDENTIFIERS = {
   GCP_AU: 'gcp-au',
   GCP_EU: 'gcp-eu',
+  GCP_SA: 'gcp-sa',
   GCP_US: 'gcp-us',
   AWS_EU: 'aws-eu',
   AWS_US: 'aws-us',
@@ -19,6 +20,8 @@ export const MC_API_URLS = {
     'https://mc-api.australia-southeast1.gcp.commercetools.com',
   [CLOUD_IDENTIFIERS.GCP_EU]:
     'https://mc-api.europe-west1.gcp.commercetools.com',
+  [CLOUD_IDENTIFIERS.GCP_SA]:
+    'https://mc-api.me-central2.gcp.commercetools.com',
   [CLOUD_IDENTIFIERS.GCP_US]:
     'https://mc-api.us-central1.gcp.commercetools.com',
   [CLOUD_IDENTIFIERS.AWS_EU]:

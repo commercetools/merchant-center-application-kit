@@ -48,6 +48,8 @@ const mapCloudIdentifierToIssuer = <Request extends TBaseRequest>(
       return MC_API_URLS[CLOUD_IDENTIFIERS.GCP_AU];
     case CLOUD_IDENTIFIERS.GCP_EU:
       return MC_API_URLS[CLOUD_IDENTIFIERS.GCP_EU];
+    case CLOUD_IDENTIFIERS.GCP_SA:
+      return MC_API_URLS[CLOUD_IDENTIFIERS.GCP_SA];
     case CLOUD_IDENTIFIERS.GCP_US:
       return MC_API_URLS[CLOUD_IDENTIFIERS.GCP_US];
     case CLOUD_IDENTIFIERS.AWS_EU:

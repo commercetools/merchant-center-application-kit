@@ -49,6 +49,7 @@ describe.each`
   ${'https://mc-api.ct-test.com'} | ${'https://mc-api.ct-test.com'}
   ${'gcp-au'}                     | ${'https://mc-api.australia-southeast1.gcp.commercetools.com'}
   ${'gcp-eu'}                     | ${'https://mc-api.europe-west1.gcp.commercetools.com'}
+  ${'gcp-sa'}                     | ${'https://mc-api.me-central2.gcp.commercetools.com'}
   ${'gcp-us'}                     | ${'https://mc-api.us-central1.gcp.commercetools.com'}
   ${'aws-eu'}                     | ${'https://mc-api.eu-central-1.aws.commercetools.com'}
   ${'aws-us'}                     | ${'https://mc-api.us-east-2.aws.commercetools.com'}
