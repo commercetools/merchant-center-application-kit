@@ -30,7 +30,6 @@
   },
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/sentry": "workspace:^",
     "@emotion/react": "catalog:build",
     "@types/lodash": "catalog:",

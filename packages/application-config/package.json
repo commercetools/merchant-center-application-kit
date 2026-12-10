@@ -59,7 +59,6 @@
     "@babel/core": "catalog:build",
     "@babel/register": "catalog:build",
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/constants": "workspace:^",
     "@types/lodash": "catalog:",
     "@types/react": "catalog:react",
