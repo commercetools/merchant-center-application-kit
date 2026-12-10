@@ -305,7 +305,6 @@ export const STATIC_URL_PATHS = {
   LOGOUT: 'logout',
   ACCOUNT: 'account',
   AGENT_SPHERE: 'agent-sphere',
-  FRONTEND_COMPOSER: 'frontend-composer',
 } as const;
 
 type TStaticUrlPath = (typeof STATIC_URL_PATHS)[keyof typeof STATIC_URL_PATHS];
@@ -324,7 +323,6 @@ export const STATIC_URL_PATHS_IN_POSITION_OF_PROJECT_KEY = [
   STATIC_URL_PATHS.LOGOUT,
   STATIC_URL_PATHS.ACCOUNT,
   STATIC_URL_PATHS.AGENT_SPHERE,
-  STATIC_URL_PATHS.FRONTEND_COMPOSER,
 ] as const;
 export const isStaticUrlPathInPositionOfProjectKey = (value: string) =>
   includesStaticUrlPath(
@@ -336,7 +334,6 @@ export const isStaticUrlPathInPositionOfProjectKey = (value: string) =>
 export const PROJECT_KEYLESS_APPLICATION_ENTRY_POINTS = [
   STATIC_URL_PATHS.ACCOUNT,
   STATIC_URL_PATHS.AGENT_SPHERE,
-  STATIC_URL_PATHS.FRONTEND_COMPOSER,
 ] as const;
 export const isProjectKeylessApplicationEntryPoint = (value: string) =>
   includesStaticUrlPath(
@@ -347,7 +344,6 @@ export const isProjectKeylessApplicationEntryPoint = (value: string) =>
 /** Subset that still loads a project (navbar, FetchProject from storage). */
 export const PROJECT_KEYLESS_APPLICATION_ENTRY_POINTS_IN_PROJECT_CONTEXT = [
   STATIC_URL_PATHS.AGENT_SPHERE,
-  STATIC_URL_PATHS.FRONTEND_COMPOSER,
 ] as const;
 export const isProjectKeylessApplicationEntryPointInProjectContext = (
   value: string

@@ -38,6 +38,7 @@ describe.each`
   ${'avengers_01'}
   ${'agent-sphere/registry'}
   ${'agent-sphere/insights'}
+  ${'agent-sphere/frontend-composer'}
 `('validating "entryPointUriPath"', ({ entryPointUriPath }) => {
   it(`should validate "${entryPointUriPath}" correctly`, () => {
     expect(() =>

@@ -14,15 +14,11 @@
     'logout',
     'account',
     'agent-sphere',
-    'frontend-composer',
   ];
   // Mirrors `PROJECT_KEYLESS_APPLICATION_ENTRY_POINTS_IN_PROJECT_CONTEXT` in
   // `@commercetools-frontend/constants`: these paths carry no project key, but
   // the shell resolves one from storage and does render the NavBar.
-  const PROJECT_KEYLESS_SEGMENTS_WITH_NAVBAR = [
-    'agent-sphere',
-    'frontend-composer',
-  ];
+  const PROJECT_KEYLESS_SEGMENTS_WITH_NAVBAR = ['agent-sphere'];
 
   function readStorage(key) {
     try {

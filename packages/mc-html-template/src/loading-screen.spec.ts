@@ -233,8 +233,7 @@ describe('route gate', () => {
     // No project key in the URL, but the shell resolves one from storage.
     '/agent-sphere',
     '/agent-sphere/conversations',
-    '/frontend-composer',
-    '/frontend-composer/my-organization-id',
+    '/agent-sphere/frontend-composer',
   ])(
     'should show the sidebar on %s, where the shell renders a NavBar',
     (pathname) => {
