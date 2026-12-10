@@ -45,6 +45,27 @@ jest.mock('../application-shell-provider/utils', () => ({
   getBrowserHistory: jest.fn(),
 }));
 
+// Lazy parts of the shell that a test keeps "downloading": while listed here,
+// they suspend forever instead of rendering, like a chunk that never arrives.
+const mockPendingChunks = new Set();
+// A function declaration, so it exists when the hoisted mocks call it.
+function mockSuspendWhilePending(chunkName, modulePath) {
+  const { createElement, use } = jest.requireActual('react');
+  const LazyComponent = jest.requireActual(modulePath).default;
+  const pending = new Promise(() => {});
+  const Component = (props) => {
+    if (mockPendingChunks.has(chunkName)) use(pending);
+    return createElement(LazyComponent, props);
+  };
+  return { __esModule: true, default: Component };
+}
+jest.mock('../project-container', () =>
+  mockSuspendWhilePending('project-container', '../project-container')
+);
+jest.mock('../user-settings-menu', () =>
+  mockSuspendWhilePending('user-settings-menu', '../user-settings-menu')
+);
+
 const emittedPerformanceMarks = [];
 Object.defineProperty(globalThis.performance, 'mark', {
   configurable: true,
@@ -1711,6 +1732,37 @@ describe('FEC-1299 early shell rendering', () => {
       });
       await waitForLeftNavigationToBeLoaded();
       await screen.findByText('OK');
+    });
+
+    // These lazy parts mount after the chrome has replaced the HTML loading
+    // skeleton. While one downloads, only its own slot may wait.
+    describe('when a lazy part that mounts late is still downloading', () => {
+      afterEach(() => {
+        mockPendingChunks.clear();
+      });
+
+      it('should keep the chrome while the project container downloads', async () => {
+        mockPendingChunks.add('project-container');
+        const { waitForLeftNavigationToBeLoaded } = renderApp(null, {
+          environment: { enableEarlyShellRendering: true },
+        });
+        await waitForLeftNavigationToBeLoaded();
+        expect(queryAppBar()).not.toBeNull();
+        expect(
+          within(screen.getByRole('main')).getByTestId('application-loader')
+        ).toBeInTheDocument();
+        expect(screen.queryByText('OK')).not.toBeInTheDocument();
+      });
+
+      it('should keep the chrome and the routed content while the user settings menu downloads', async () => {
+        mockPendingChunks.add('user-settings-menu');
+        const { waitForLeftNavigationToBeLoaded } = renderApp(null, {
+          environment: { enableEarlyShellRendering: true },
+        });
+        await waitForLeftNavigationToBeLoaded();
+        await screen.findByText('OK');
+        expect(queryAppBar()).not.toBeNull();
+      });
     });
   });
 });

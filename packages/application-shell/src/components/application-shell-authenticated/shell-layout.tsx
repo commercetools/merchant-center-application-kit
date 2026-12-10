@@ -58,6 +58,13 @@ export const ShellLayout = (props: TShellLayoutProps) => {
       <ThemeSwitcher />
       {/* NOTE: the requests in flight loader will render a loading
     spinner into the AppBar. */}
+      {/* Like the NavBar, it is a lazy chunk without its own Suspense
+    boundary, on purpose. Both render on the chrome's first commit,
+    so while they download nothing commits and the HTML loading
+    skeleton stays on screen. A boundary would replace the skeleton
+    with a chrome that is missing them. Lazy parts that mount after
+    the first commit (UserSettingsMenu, ProjectContainer, the legacy
+    navbar icons) need their own boundary instead. */}
       <RequestsInFlightLoader />
       <SentryUserTracker user={normalizedUser ?? undefined} />
       <div

@@ -2,6 +2,7 @@ import {
   forwardRef,
   lazy,
   Fragment,
+  Suspense,
   type MouseEventHandler,
   type FocusEventHandler,
   type MouseEvent,
@@ -452,7 +453,15 @@ const ItemContainer = (props: ItemContainerProps) => {
     <ItemIconText>
       <IconWrapper>
         <Icon className="icon">
-          <IconSwitcher icon={props.icon} size="scale" />
+          {/*
+            The legacy icons are lazy chunks. A menu item can appear after the
+            shell has replaced the HTML loading skeleton, for example when a
+            feature flag turns on. Without its own boundary, the whole shell
+            suspends while the icon downloads.
+          */}
+          <Suspense fallback={null}>
+            <IconSwitcher icon={props.icon} size="scale" />
+          </Suspense>
         </Icon>
       </IconWrapper>
       {props.isMenuOpen ? (

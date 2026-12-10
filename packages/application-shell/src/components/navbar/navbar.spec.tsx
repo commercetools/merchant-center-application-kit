@@ -5,6 +5,15 @@ import { renderApp, screen } from '../../test-utils';
 import type { TNavbarMenu } from '../../types/generated/proxy';
 import { ApplicationMenu } from './navbar';
 
+// The legacy heart icon never finishes "downloading": it suspends forever,
+// like a lazy chunk that never arrives. The other tests use inline SVG icons.
+jest.mock('./legacy-icons/heart', () => {
+  const { use } = jest.requireActual('react');
+  const pending = new Promise(() => {});
+  const HeartIcon = () => use(pending);
+  return { __esModule: true, default: HeartIcon };
+});
+
 type TApplicationMenuProps = ComponentProps<typeof ApplicationMenu>;
 
 const createTestLocation = (pathname: string) =>
@@ -105,6 +114,21 @@ describe('when the menu item belongs to a project-scoped application', () => {
       'aria-current',
       'page'
     );
+  });
+});
+
+describe('when the menu item uses a legacy icon that is still downloading', () => {
+  it('should render the menu item without waiting for the icon', async () => {
+    renderApplicationMenu(
+      { menu: createTestMenu({ icon: 'HeartIcon' }) },
+      '/test-project/products'
+    );
+
+    expect(
+      await screen.findByRole('link', { name: 'Products' })
+    ).toHaveAttribute('href', '/test-project/products');
+    // The test utilities' own Suspense fallback.
+    expect(screen.queryByText('Loading...')).not.toBeInTheDocument();
   });
 });
 
