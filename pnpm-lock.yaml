@@ -2258,9 +2258,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@types/express':
         specifier: 'catalog:'
         version: 4.17.25
@@ -2287,9 +2284,6 @@ importers:
   packages-backend/loggers:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@types/lodash':
@@ -2333,9 +2327,6 @@ importers:
   packages/actions-global:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/browser-history':
@@ -2382,9 +2373,6 @@ importers:
   packages/application-components:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/actions-global':
@@ -2559,9 +2547,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@commercetools-frontend/constants':
         specifier: workspace:^
         version: link:../constants
@@ -2609,9 +2594,6 @@ importers:
   packages/application-shell:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/actions-global':
@@ -2876,9 +2858,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@commercetools-frontend/application-config':
         specifier: workspace:^
         version: link:../application-config
@@ -3047,9 +3026,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@types/history':
         specifier: catalog:react
         version: 4.7.11
@@ -3111,9 +3087,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
     devDependencies:
       '@types/jest':
         specifier: catalog:test
@@ -3128,9 +3101,6 @@ importers:
         specifier: catalog:build
         version: 7.29.7(supports-color@8.1.1)
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/application-config':
@@ -3171,9 +3141,6 @@ importers:
   packages/cypress:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/application-config':
@@ -3275,9 +3242,6 @@ importers:
   packages/i18n:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-community-kit/i18n':
@@ -3430,9 +3394,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@commercetools-frontend/sentry':
         specifier: workspace:^
         version: link:../sentry
@@ -3500,9 +3461,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
     devDependencies:
       '@commercetools-frontend/application-config':
         specifier: workspace:^
@@ -3520,9 +3478,6 @@ importers:
   packages/mc-html-template:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/application-config':
@@ -3830,9 +3785,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
     devDependencies:
       redux:
         specifier: catalog:react
@@ -3841,9 +3793,6 @@ importers:
   packages/permissions:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/application-shell-connectors':
@@ -3896,9 +3845,6 @@ importers:
   packages/react-notifications:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
       '@commercetools-frontend/actions-global':
@@ -4013,9 +3959,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@commercetools-frontend/constants':
         specifier: workspace:^
         version: link:../constants
@@ -4095,9 +4038,6 @@ importers:
       '@babel/runtime':
         specifier: catalog:build
         version: 7.29.10
-      '@babel/runtime-corejs3':
-        specifier: catalog:build
-        version: 7.29.10
       '@commercetools-frontend/browser-history':
         specifier: workspace:^
         version: link:../browser-history
@@ -4145,9 +4085,6 @@ importers:
   packages/url-utils:
     dependencies:
       '@babel/runtime':
-        specifier: catalog:build
-        version: 7.29.10
-      '@babel/runtime-corejs3':
         specifier: catalog:build
         version: 7.29.10
     devDependencies:
@@ -13339,6 +13276,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -15638,6 +15576,7 @@ packages:
 
   node-abort-controller@3.1.1:
     resolution: {integrity: sha512-AGK2yQKIjRuqnc6VkX2Xj5d+QW8xZ87pa1UK6yA6ouUyuxfHuMP6umE5QK7UmTeOAymo+Zx1Fxiuw9rVx8taHQ==}
+    deprecated: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
 
   node-addon-api@7.1.1:
     resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
