@@ -9,6 +9,8 @@ describe.each`
   ${'agent-sphere'}          | ${true}
   ${'agent-sphere/registry'} | ${true}
   ${'agent-sphere/insights'} | ${true}
+  ${'frontend-composer'}     | ${true}
+  ${'frontend-composer/org'} | ${true}
   ${'account'}               | ${true}
   ${'account/profile'}       | ${true}
   ${'login'}                 | ${false}
@@ -28,6 +30,8 @@ describe.each`
   ${'agent-sphere'}          | ${true}
   ${'agent-sphere/registry'} | ${true}
   ${'agent-sphere/insights'} | ${true}
+  ${'frontend-composer'}     | ${true}
+  ${'frontend-composer/org'} | ${true}
   ${'account'}               | ${false}
   ${'account/profile'}       | ${false}
   ${'products'}              | ${false}
@@ -46,6 +50,7 @@ describe.each`
   value                      | expected
   ${'agent-sphere'}          | ${true}
   ${'agent-sphere/registry'} | ${true}
+  ${'frontend-composer'}     | ${true}
   ${'account'}               | ${true}
   ${'login'}                 | ${true}
   ${'logout'}                | ${true}
