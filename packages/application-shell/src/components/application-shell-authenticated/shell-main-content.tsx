@@ -1,4 +1,4 @@
-import { type JSX, type ReactNode, type RefObject } from 'react';
+import { type JSX, type ReactNode, type RefObject, Suspense } from 'react';
 import { css } from '@emotion/react';
 import styled from '@emotion/styled';
 import { Redirect, Route, Switch } from 'react-router-dom';
@@ -218,19 +218,28 @@ export const ShellMainContent = (props: TShellMainContentProps) => {
                 })()}
               </Route>
               <Route exact={false} path="/:projectKey">
-                <ProjectContainer
-                  user={normalizedUser}
-                  environment={applicationEnvironment}
-                  disableRoutePermissionCheck={
-                    props.disableRoutePermissionCheck
-                  }
-                  // This effectively renders the
-                  // children, which is the application
-                  // specific part
-                  render={props.render}
-                >
-                  {props.children}
-                </ProjectContainer>
+                {/*
+                  The project container is a lazy chunk. With early shell
+                  rendering it mounts once the user and the locale data have
+                  loaded, after the shell has replaced the HTML loading
+                  skeleton. Without its own boundary, the whole shell suspends
+                  while it downloads.
+                */}
+                <Suspense fallback={<ApplicationLoader />}>
+                  <ProjectContainer
+                    user={normalizedUser}
+                    environment={applicationEnvironment}
+                    disableRoutePermissionCheck={
+                      props.disableRoutePermissionCheck
+                    }
+                    // This effectively renders the
+                    // children, which is the application
+                    // specific part
+                    render={props.render}
+                  >
+                    {props.children}
+                  </ProjectContainer>
+                </Suspense>
               </Route>
             </Switch>
           </div>

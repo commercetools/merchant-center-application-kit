@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { css } from '@emotion/react';
 import { useLocation } from 'react-router-dom';
 import { ProjectStamp } from '@commercetools-frontend/application-components';
@@ -139,13 +140,18 @@ const AppBar = (props: Props) => {
       >
         <div id={CONTAINERS.LEFT_OF_PROFILE}></div>
         {props.user ? (
-          <UserSettingsMenu
-            language={props.user.language}
-            firstName={props.user.firstName}
-            lastName={props.user.lastName}
-            gravatarHash={props.user.gravatarHash}
-            email={props.user.email}
-          />
+          // The menu is a lazy chunk that mounts once the user has loaded,
+          // after the shell has replaced the HTML loading skeleton. Without
+          // its own boundary, the whole shell suspends while it downloads.
+          <Suspense fallback={<LoadingPlaceholder shape="dot" size="l" />}>
+            <UserSettingsMenu
+              language={props.user.language}
+              firstName={props.user.firstName}
+              lastName={props.user.lastName}
+              gravatarHash={props.user.gravatarHash}
+              email={props.user.email}
+            />
+          </Suspense>
         ) : (
           <LoadingPlaceholder shape="dot" size="l" />
         )}
