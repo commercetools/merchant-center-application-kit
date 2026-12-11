@@ -1,5 +1,12 @@
 # @commercetools-frontend/sdk
 
+## 27.19.0
+
+### Patch Changes
+
+- Updated dependencies [[`55d62f4`](https://github.com/commercetools/merchant-center-application-kit/commit/55d62f4c246896ed4a7f6bc6f752d6c96dd47f97)]:
+  - @commercetools-frontend/constants@27.19.0
+
 ## 27.18.0
 
 ### Patch Changes

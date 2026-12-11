@@ -1,5 +1,7 @@
 # @commercetools-frontend/mc-dev-authentication
 
+## 27.19.0
+
 ## 27.18.0
 
 ## 27.17.1

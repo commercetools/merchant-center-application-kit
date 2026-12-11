@@ -1,5 +1,28 @@
 # @commercetools-frontend/application-shell
 
+## 27.19.0
+
+### Patch Changes
+
+- [#4244](https://github.com/commercetools/merchant-center-application-kit/pull/4244) [`360f579`](https://github.com/commercetools/merchant-center-application-kit/commit/360f579f765aa7ff15d3075f4f95e0c4083f73af) Thanks [@ragafus](https://github.com/ragafus)! - Fix the Merchant Center going blank for a moment while the shell downloads the user settings menu, the project container or a legacy navbar icon
+
+- Updated dependencies [[`55d62f4`](https://github.com/commercetools/merchant-center-application-kit/commit/55d62f4c246896ed4a7f6bc6f752d6c96dd47f97)]:
+  - @commercetools-frontend/constants@27.19.0
+  - @commercetools-frontend/actions-global@27.19.0
+  - @commercetools-frontend/application-components@27.19.0
+  - @commercetools-frontend/application-config@27.19.0
+  - @commercetools-frontend/application-shell-connectors@27.19.0
+  - @commercetools-frontend/assets@27.19.0
+  - @commercetools-frontend/browser-history@27.19.0
+  - @commercetools-frontend/i18n@27.19.0
+  - @commercetools-frontend/l10n@27.19.0
+  - @commercetools-frontend/notifications@27.19.0
+  - @commercetools-frontend/permissions@27.19.0
+  - @commercetools-frontend/react-notifications@27.19.0
+  - @commercetools-frontend/sdk@27.19.0
+  - @commercetools-frontend/sentry@27.19.0
+  - @commercetools-frontend/url-utils@27.19.0
+
 ## 27.18.0
 
 ### Patch Changes
