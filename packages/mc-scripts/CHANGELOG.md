@@ -1,5 +1,20 @@
 # @commercetools-frontend/mc-scripts
 
+## 27.19.0
+
+### Patch Changes
+
+- [#4238](https://github.com/commercetools/merchant-center-application-kit/pull/4238) [`1809b34`](https://github.com/commercetools/merchant-center-application-kit/commit/1809b348959473834031cfba1e6b96a01267f90f) Thanks [@ByronDWall](https://github.com/ByronDWall)! - Fix production and development builds failing with webpack 5.110.0 or later when `@commercetools/nimbus` is not installed (`export 'Splitter' (imported as 'Splitter') was not found in '@commercetools/nimbus'`). The Nimbus stub no longer exports an object literal, which webpack now analyzes statically.
+
+- Updated dependencies [[`55d62f4`](https://github.com/commercetools/merchant-center-application-kit/commit/55d62f4c246896ed4a7f6bc6f752d6c96dd47f97)]:
+  - @commercetools-frontend/constants@27.19.0
+  - @commercetools-frontend/mc-html-template@27.19.0
+  - @commercetools-frontend/application-components@27.19.0
+  - @commercetools-frontend/application-config@27.19.0
+  - @commercetools-frontend/assets@27.19.0
+  - @commercetools-frontend/babel-preset-mc-app@27.19.0
+  - @commercetools-frontend/mc-dev-authentication@27.19.0
+
 ## 27.18.0
 
 ### Patch Changes
