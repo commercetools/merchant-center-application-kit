@@ -3,8 +3,9 @@
 // script fetches, which is an external and not always up to date source.
 // The label comes from CLDR, the symbol and fraction digits are defined here.
 const ADDITIONAL_CURRENCIES = {
-  // Mauritanian ouguiya (replaced MRO in 2018)
-  MRU: { symbol: 'UM', fractionDigits: 2 },
+  // Mauritanian ouguiya (replaced MRO in 2018). The symbol is the native
+  // (Arabic) one, like MRO, as defined by CLDR for the `ar` locale.
+  MRU: { symbol: 'أ.م.', fractionDigits: 2 },
   // Venezuelan bolívar soberano (replaced VEF in 2018)
   VES: { symbol: 'Bs.S', fractionDigits: 2 },
 };

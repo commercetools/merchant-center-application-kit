@@ -22,7 +22,7 @@ describe('addAdditionalCurrencies', () => {
       EUR: { label: 'Euro', symbol: '€', fractionDigits: 2 },
       MRU: {
         label: 'Mauritanian Ouguiya',
-        symbol: 'UM',
+        symbol: 'أ.م.',
         fractionDigits: 2,
       },
       VES: {
