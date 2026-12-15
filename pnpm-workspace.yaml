@@ -115,6 +115,9 @@ overrides:
   '@remix-run/router': ^1.23.3
   # @mswjs/interceptors 0.17 and cldr ask for ^0.8.3; this keeps them on 0.9.x.
   '@xmldom/xmldom': ^0.9.12
+  # cldr (used by packages/l10n to generate data) calls DOMParser#parseFromString
+  # without a mime type, which @xmldom/xmldom 0.9.x rejects. Keep it on 0.8.x.
+  'cldr>@xmldom/xmldom': ^0.8.11
   fflate: ^0.8.3
   # @ardatan/relay-compiler asks for ~3.7.6; this keeps it on 5.x.
   immutable: ^5.1.8
