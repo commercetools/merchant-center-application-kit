@@ -13,6 +13,7 @@ const moment = require('moment-timezone');
 const fetch = require('node-fetch');
 const prettier = require('prettier');
 const supportedLocales = require('../supported-locales');
+const { addAdditionalCurrencies } = require('./additional-currencies');
 const parseUnhandledTimeZones = require('./parse-unhandled-time-zones');
 
 const prettierConfig = prettier.resolveConfig.sync();
@@ -144,7 +145,7 @@ const extractCurrencyDataForLocale = async (locale) => {
     'http://www.localeplanet.com/api/auto/currencymap.json'
   ).then((response) => response.json());
 
-  const baseCurrencies = Object.keys(activeCurrencies).reduce(
+  const activeBaseCurrencies = Object.keys(activeCurrencies).reduce(
     (acc, key) =>
       // `currencyInfo` given by `cldr` may not contain any information based on the
       // currencyCode that we fetched from `currencymap.json`, so we have this definition
@@ -159,6 +160,11 @@ const extractCurrencyDataForLocale = async (locale) => {
           })
         : acc,
     {}
+  );
+
+  const baseCurrencies = addAdditionalCurrencies(
+    activeBaseCurrencies,
+    currencyInfo
   );
 
   // Add variant currencies (same label/symbol as base, fractionDigits forced to 0).
