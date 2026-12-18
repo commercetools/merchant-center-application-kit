@@ -1,5 +1,7 @@
 # @commercetools-frontend/constants
 
+## 27.20.0
+
 ## 27.19.0
 
 ### Minor Changes

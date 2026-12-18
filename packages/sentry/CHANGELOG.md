@@ -1,5 +1,13 @@
 # @commercetools-frontend/sentry
 
+## 27.20.0
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/browser-history@27.20.0
+  - @commercetools-frontend/constants@27.20.0
+
 ## 27.19.0
 
 ### Patch Changes

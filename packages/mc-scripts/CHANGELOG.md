@@ -1,5 +1,26 @@
 # @commercetools-frontend/mc-scripts
 
+## 27.20.0
+
+### Minor Changes
+
+- [#4248](https://github.com/commercetools/merchant-center-application-kit/pull/4248) [`62fe08b`](https://github.com/commercetools/merchant-center-application-kit/commit/62fe08b8503e9f2fe704456c046f95a898d08915) Thanks [@ByronDWall](https://github.com/ByronDWall)! - Raise the minimum supported Node.js version to `^22.23.5 || ^24.22.3 || >=26.15.1`.
+
+  Node.js 26 releases before 26.15.1 are affected by CVE-2026-143945, a remote code execution vulnerability in `JSON.parse`. Only the Node.js 26 minimum changes; the Node.js 22 and 24 minimums stay the same.
+
+  This is released as a minor version as a security exception. If you run Custom Applications or Custom Views on Node.js 26, upgrade to Node.js 26.15.1 or newer and rebuild your images.
+
+### Patch Changes
+
+- Updated dependencies [[`62fe08b`](https://github.com/commercetools/merchant-center-application-kit/commit/62fe08b8503e9f2fe704456c046f95a898d08915)]:
+  - @commercetools-frontend/application-config@27.20.0
+  - @commercetools-frontend/babel-preset-mc-app@27.20.0
+  - @commercetools-frontend/mc-dev-authentication@27.20.0
+  - @commercetools-frontend/mc-html-template@27.20.0
+  - @commercetools-frontend/application-components@27.20.0
+  - @commercetools-frontend/assets@27.20.0
+  - @commercetools-frontend/constants@27.20.0
+
 ## 27.19.0
 
 ### Patch Changes

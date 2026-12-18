@@ -1,5 +1,14 @@
 # @commercetools-frontend/cypress
 
+## 27.20.0
+
+### Patch Changes
+
+- Updated dependencies [[`62fe08b`](https://github.com/commercetools/merchant-center-application-kit/commit/62fe08b8503e9f2fe704456c046f95a898d08915)]:
+  - @commercetools-frontend/application-config@27.20.0
+  - @commercetools-frontend/application-shell@27.20.0
+  - @commercetools-frontend/constants@27.20.0
+
 ## 27.19.0
 
 ### Patch Changes
