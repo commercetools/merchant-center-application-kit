@@ -504,6 +504,11 @@
     "symbol": "أ.م.‏",
     "fractionDigits": 0
   },
+  "MRU": {
+    "label": "ouguiya mauritanien",
+    "symbol": "أ.م.",
+    "fractionDigits": 2
+  },
   "MUR": {
     "label": "roupie mauricienne",
     "symbol": "Rs",
@@ -787,6 +792,11 @@
   "VEF": {
     "label": "bolivar vénézuélien (2008–2018)",
     "symbol": "Bs.",
+    "fractionDigits": 2
+  },
+  "VES": {
+    "label": "bolivar vénézuélien",
+    "symbol": "Bs.S",
     "fractionDigits": 2
   },
   "VND": {
