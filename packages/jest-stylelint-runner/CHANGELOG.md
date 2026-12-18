@@ -1,5 +1,7 @@
 # @commercetools-frontend/jest-stylelint-runner
 
+## 27.20.0
+
 ## 27.19.0
 
 ## 27.18.0
