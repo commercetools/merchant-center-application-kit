@@ -1,5 +1,13 @@
 # @commercetools-frontend/permissions
 
+## 27.20.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/application-shell-connectors@27.20.1
+  - @commercetools-frontend/sentry@27.20.1
+
 ## 27.20.0
 
 ### Patch Changes

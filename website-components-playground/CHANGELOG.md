@@ -1,5 +1,16 @@
 # @commercetools-website/components-playground
 
+## 27.20.1
+
+### Patch Changes
+
+- Updated dependencies [[`af023de`](https://github.com/commercetools/merchant-center-application-kit/commit/af023de40d8fa955a84f2179a5c199bc92b6a386)]:
+  - @commercetools-frontend/l10n@27.20.1
+  - @commercetools-frontend/application-components@27.20.1
+  - @commercetools-frontend/browser-history@27.20.1
+  - @commercetools-frontend/constants@27.20.1
+  - @commercetools-frontend/i18n@27.20.1
+
 ## 27.20.0
 
 ### Patch Changes

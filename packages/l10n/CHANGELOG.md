@@ -1,5 +1,16 @@
 # @commercetools-frontend/l10n
 
+## 27.20.1
+
+### Patch Changes
+
+- [#4246](https://github.com/commercetools/merchant-center-application-kit/pull/4246) [`af023de`](https://github.com/commercetools/merchant-center-application-kit/commit/af023de40d8fa955a84f2179a5c199bc92b6a386) Thanks [@nima-ct](https://github.com/nima-ct)! - Add the `MRU` (Mauritanian ouguiya) and `VES` (Venezuelan bolívar soberano) currencies to the currency data. Both are valid ISO 4217 codes accepted by the commercetools API but were missing from the generated data, so they could not be selected in the project currencies settings.
+
+  The generation script now has an `ADDITIONAL_CURRENCIES` list for valid currencies that the external active-currencies list does not include.
+
+- Updated dependencies []:
+  - @commercetools-frontend/sentry@27.20.1
+
 ## 27.20.0
 
 ### Patch Changes

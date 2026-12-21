@@ -1,5 +1,7 @@
 # @commercetools-frontend/babel-preset-mc-app
 
+## 27.20.1
+
 ## 27.20.0
 
 ### Minor Changes

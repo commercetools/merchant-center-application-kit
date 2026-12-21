@@ -1,5 +1,14 @@
 # @commercetools-frontend/cypress
 
+## 27.20.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/application-config@27.20.1
+  - @commercetools-frontend/application-shell@27.20.1
+  - @commercetools-frontend/constants@27.20.1
+
 ## 27.20.0
 
 ### Patch Changes
