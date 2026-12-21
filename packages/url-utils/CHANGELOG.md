@@ -1,5 +1,7 @@
 # @commercetools-frontend/url-utils
 
+## 27.20.1
+
 ## 27.20.0
 
 ## 27.19.0

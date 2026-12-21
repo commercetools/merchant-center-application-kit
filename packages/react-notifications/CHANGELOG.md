@@ -1,5 +1,16 @@
 # @commercetools-frontend/react-notifications
 
+## 27.20.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/actions-global@27.20.1
+  - @commercetools-frontend/application-components@27.20.1
+  - @commercetools-frontend/constants@27.20.1
+  - @commercetools-frontend/notifications@27.20.1
+  - @commercetools-frontend/sentry@27.20.1
+
 ## 27.20.0
 
 ### Patch Changes

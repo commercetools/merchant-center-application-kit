@@ -1,5 +1,7 @@
 # @commercetools-backend/express
 
+## 27.20.1
+
 ## 27.20.0
 
 ### Minor Changes
