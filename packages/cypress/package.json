@@ -36,7 +36,6 @@
   ],
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/application-config": "workspace:^",
     "@commercetools-frontend/application-shell": "workspace:^",
     "@commercetools-frontend/constants": "workspace:^",

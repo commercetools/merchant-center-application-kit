@@ -20,7 +20,6 @@
   "dependencies": {
     "@babel/core": "catalog:build",
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/application-config": "workspace:^",
     "@types/babel__core": "catalog:",
     "@types/semver": "catalog:",

@@ -33,7 +33,6 @@
   },
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-community-kit/i18n": "catalog:",
     "@commercetools-frontend/sentry": "workspace:^",
     "@commercetools-uikit/i18n": "catalog:repo",

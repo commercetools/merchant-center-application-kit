@@ -19,7 +19,6 @@
   "files": ["dist", "package.json", "LICENSE", "README.md"],
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/application-shell-connectors": "workspace:^",
     "@commercetools-frontend/sentry": "workspace:^",
     "@emotion/react": "catalog:build",

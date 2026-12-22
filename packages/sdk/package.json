@@ -22,7 +22,6 @@
   "files": ["dist", "test-utils", "package.json", "LICENSE", "README.md"],
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@commercetools-frontend/constants": "workspace:^",
     "@commercetools/api-request-builder": "catalog:",
     "@commercetools/http-user-agent": "catalog:",
