@@ -1,5 +1,22 @@
 # playground
 
+## 27.20.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-frontend/actions-global@27.20.2
+  - @commercetools-frontend/application-components@27.20.2
+  - @commercetools-frontend/application-shell@27.20.2
+  - @commercetools-frontend/application-shell-connectors@27.20.2
+  - @commercetools-frontend/assets@27.20.2
+  - @commercetools-frontend/browser-history@27.20.2
+  - @commercetools-frontend/constants@27.20.2
+  - @commercetools-frontend/i18n@27.20.2
+  - @commercetools-frontend/l10n@27.20.2
+  - @commercetools-frontend/permissions@27.20.2
+  - @commercetools-frontend/sdk@27.20.2
+
 ## 27.20.1
 
 ### Patch Changes

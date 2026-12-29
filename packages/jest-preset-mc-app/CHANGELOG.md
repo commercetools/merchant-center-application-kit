@@ -1,5 +1,14 @@
 # @commercetools-frontend/jest-preset-mc-app
 
+## 27.20.2
+
+### Patch Changes
+
+- [#4251](https://github.com/commercetools/merchant-center-application-kit/pull/4251) [`9caa110`](https://github.com/commercetools/merchant-center-application-kit/commit/9caa110094641f43122c8f2ed5b84ccb97d03e8e) Thanks [@ragafus](https://github.com/ragafus)! - Map Vite-style `?url` asset imports (e.g. `image-broken.svg?url`) to the file stub. Previously, any test suite that imported a package shipping such an import (like `@commercetools/merchant-center-shared-ui` 1.0.0, a dependency of `@commercetools-frontend/experimental-components` 10.x) failed with `ENOENT`.
+
+- Updated dependencies []:
+  - @commercetools-frontend/babel-preset-mc-app@27.20.2
+
 ## 27.20.1
 
 ### Patch Changes
