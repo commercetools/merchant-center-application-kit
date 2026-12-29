@@ -23,7 +23,10 @@ module.exports = {
   moduleFileExtensions: ['js', 'mjs', 'cjs', 'jsx', 'ts', 'tsx', 'json'],
   moduleDirectories: ['src', 'node_modules'],
   moduleNameMapper: {
-    '\\.(jpg|jpeg|png|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$':
+    // The optional `?url` suffix covers Vite-style asset URL imports
+    // (e.g. `image-broken.svg?url`), which published packages such as
+    // `@commercetools/merchant-center-shared-ui` ship in their builds.
+    '\\.(jpg|jpeg|png|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)(\\?url)?$':
       defaultTransformFile,
     '\\.css$': 'identity-obj-proxy',
     // Force @react-hook packages to use CJS version instead of ESM
