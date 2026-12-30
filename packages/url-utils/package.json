@@ -18,8 +18,7 @@
   "module": "dist/commercetools-frontend-url-utils.esm.js",
   "files": ["dist", "package.json", "LICENSE", "README.md"],
   "dependencies": {
-    "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build"
+    "@babel/runtime": "catalog:build"
   },
   "devDependencies": {
     "@types/jest": "catalog:test"

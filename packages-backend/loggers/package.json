@@ -26,7 +26,6 @@
   "files": ["dist", "package.json", "LICENSE", "README.md"],
   "dependencies": {
     "@babel/runtime": "catalog:build",
-    "@babel/runtime-corejs3": "catalog:build",
     "@types/lodash": "catalog:",
     "@types/triple-beam": "catalog:",
     "express-winston": "catalog:",

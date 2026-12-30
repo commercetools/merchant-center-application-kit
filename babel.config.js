@@ -10,6 +10,9 @@ module.exports = {
       '@commercetools-frontend/babel-preset-mc-app',
       {
         runtime: 'automatic',
+        // Do not couple the published libraries to `core-js`: polyfills are
+        // the responsibility of the consuming application.
+        disableCoreJs: true,
         keepPropTypes: true,
         disableLooseMode: process.env.CYPRESS_CI === 'true',
       },
