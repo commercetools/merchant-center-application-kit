@@ -4,6 +4,7 @@
   "description": "Merchant Center Application Kit (monorepo)",
   "private": true,
   "scripts": {
+    "audit:mcp": "npx --yes agent-config-guard@0.1.2 scan .mcp.json --fail-on warning",
     "preinstall": "npx only-allow pnpm",
     "postinstall": "./scripts/postinstall.sh",
     "auth": "npm_config_registry=https://registry.npmjs.org npm whoami",
